@@ -78,8 +78,7 @@ Independent runs are welcome, especially ones where xone does badly. See [CONTRI
 
 ## xOneRS
 
-xbench can benchmark the xone client but does not contain it. xOneRS is being open-sourced under
-AGPL-3.0-or-later; commercial licences available from xOneSH (hello@xone.sh).
+xbench can benchmark the xone client but does not contain it. xOneRS is open source under AGPL-3.0-or-later: https://github.com/xOneSH/xone-rs. Commercial licences are available from xOneSH (hello@xone.sh).
 
 ## License
 
