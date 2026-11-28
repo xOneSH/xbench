@@ -1,0 +1,7 @@
+xbench
+Copyright 2026 xOneSH
+
+Licensed under the Apache License, Version 2.0. See the LICENSE file.
+
+xbench and run.sh only benchmark third-party clients (geth, reth, Nethermind) and the
+xone client; they do not include or redistribute any of them.
